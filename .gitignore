@@ -1,0 +1,12 @@
+# Especificaciones / prompts internos
+Conciliador_Farmaceutico
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de editores
+.vscode/
+*.swp
+*~
